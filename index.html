@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Plantex - Website Tanaman</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#2E8B57" /* SeaGreen */,
+              secondary: "#1E5128" /* Darker Green */,
+              light: "#D8F3DC" /* Light Mint */,
+              body: "#F0FDF4" /* Very Light Green Background */,
+            },
+            fontFamily: {
+              sans: ["Poppins", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 10px;
+        background: #f1f1f1;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #2e8b57;
+        border-radius: 10px;
+      }
+    </style>
+  </head>
+  <body class="bg-body text-gray-800 font-sans">
+    <header
+      data-aos="fade-down"
+      class="fixed w-full top-0 z-50 bg-white/80 backdrop-blur-md shadow-sm transition-all"
+      id="header"
+    >
+      <nav
+        class="container mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <a
+          href="#"
+          class="text-2xl font-bold text-primary flex items-center gap-2"
+        >
+          <i class="ri-leaf-line"></i> Plantex
+        </a>
+
+        <div class="hidden md:flex gap-8">
+          <a
+            href="#home"
+            class="text-gray-600 hover:text-primary font-medium transition"
+            >Beranda</a
+          >
+          <a
+            href="#about"
+            class="text-gray-600 hover:text-primary font-medium transition"
+            >Tentang</a
+          >
+          <a
+            href="#popular"
+            class="text-gray-600 hover:text-primary font-medium transition"
+            >Populer</a
+          >
+        </div>
+
+        <div class="flex items-center gap-4">
+          <div class="hidden md:block">
+            <a
+              href="#"
+              class="bg-primary text-white px-5 py-2 rounded-full hover:bg-secondary transition shadow-lg hover:shadow-green-500/30"
+              >Beli Sekarang</a
+            >
+          </div>
+          <i
+            class="ri-menu-3-line text-2xl md:hidden cursor-pointer"
+            id="nav-toggle"
+          ></i>
+        </div>
+      </nav>
+
+      <div
+        class="md:hidden hidden bg-white border-t absolute w-full"
+        id="nav-menu"
+      >
+        <div class="flex flex-col p-6 gap-4">
+          <a
+            href="#home"
+            class="text-gray-600 hover:text-primary"
+            >Beranda</a
+          >
+          <a
+            href="#about"
+            class="text-gray-600 hover:text-primary"
+            >Tentang</a
+          >
+          <a
+            href="#popular"
+            class="text-gray-600 hover:text-primary"
+            >Populer</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main class="mt-20 overflow-hidden">
+      <section
+        data-aos="fade-right"
+        id="home"
+        class="container mx-auto px-6 py-16 md:py-24"
+      >
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center"
+        >
+          <div class="space-y-6">
+            <h1
+              class="text-4xl md:text-6xl font-bold leading-tight text-secondary"
+            >
+              Tanaman Hias <br />
+              <span class="text-primary"
+                >Untuk Rumah Anda</span
+              >
+            </h1>
+            <p class="text-gray-500 text-lg max-w-md">
+              Kami menyediakan berbagai jenis tanaman hias
+              terbaik untuk mempercantik ruangan dan
+              menyegarkan udara di rumah Anda.
+            </p>
+            <div class="flex gap-4">
+              <a
+                href="#popular"
+                class="bg-primary text-white px-8 py-3 rounded-lg hover:bg-secondary transition flex items-center gap-2 shadow-lg shadow-green-500/30"
+              >
+                Jelajahi <i class="ri-arrow-right-line"></i>
+              </a>
+              <a
+                href="#about"
+                class="text-primary px-8 py-3 rounded-lg hover:bg-light transition flex items-center gap-2"
+              >
+                Lihat Video
+                <i class="ri-play-circle-fill text-xl"></i>
+              </a>
+            </div>
+
+            <div class="flex gap-8 pt-8">
+              <div>
+                <h2
+                  class="text-3xl font-bold text-secondary"
+                >
+                  500+
+                </h2>
+                <p class="text-gray-500 text-sm">Terjual</p>
+              </div>
+              <div>
+                <h2
+                  class="text-3xl font-bold text-secondary"
+                >
+                  100+
+                </h2>
+                <p class="text-gray-500 text-sm">Spesies</p>
+              </div>
+            </div>
+          </div>
+          <div
+            data-aos="zoom-in"
+            class="relative flex justify-center"
+          >
+            <img
+              src="https://digital-bucket-v3.prod.bfi.co.id/assets/Blog/Blog%20New/Usaha%20tanaman%20hias/Usaha%20tanaman%20hias.jpg"
+              alt="Tanaman Hero"
+              class="w-3/4 drop-shadow-2xl rounded-2xl"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section
+        data-aos="fade-up"
+        id="services"
+        class="container mx-auto px-6 py-16"
+      >
+        <h2
+          class="text-center text-2xl font-bold text-secondary mb-12"
+        >
+          Layanan Kami
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div
+            class="bg-white p-8 rounded-2xl shadow-lg hover:-translate-y-2 transition duration-300 text-center border border-gray-100"
+          >
+            <i
+              class="ri-plant-line text-4xl text-primary mb-4 block"
+            ></i>
+            <h3
+              class="text-xl font-bold mb-2 text-secondary"
+            >
+              Tanaman Segar
+            </h3>
+            <p class="text-gray-500 text-sm">
+              Kami memastikan semua tanaman dikirim dalam
+              kondisi segar dan sehat.
+            </p>
+          </div>
+          <div
+            class="bg-white p-8 rounded-2xl shadow-lg hover:-translate-y-2 transition duration-300 text-center border border-gray-100"
+          >
+            <i
+              class="ri-truck-line text-4xl text-primary mb-4 block"
+            ></i>
+            <h3
+              class="text-xl font-bold mb-2 text-secondary"
+            >
+              Pengiriman Cepat
+            </h3>
+            <p class="text-gray-500 text-sm">
+              Layanan pengiriman ekspres aman ke seluruh
+              wilayah.
+            </p>
+          </div>
+          <div
+            class="bg-white p-8 rounded-2xl shadow-lg hover:-translate-y-2 transition duration-300 text-center border border-gray-100"
+          >
+            <i
+              class="ri-customer-service-2-line text-4xl text-primary mb-4 block"
+            ></i>
+            <h3
+              class="text-xl font-bold mb-2 text-secondary"
+            >
+              Layanan 24/7
+            </h3>
+            <p class="text-gray-500 text-sm">
+              Tim kami siap membantu Anda merawat tanaman
+              kapan saja.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="about"
+        class="container mx-auto px-6 py-16"
+      >
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center"
+        >
+          <div data-aos="fade-up-right" class="relative">
+            <img
+              src="https://images.unsplash.com/photo-1463320898484-cdee8141c787?q=80&w=1000&auto=format&fit=crop"
+              alt="About Us"
+              class="rounded-3xl shadow-xl w-full object-cover h-[400px]"
+            />
+          </div>
+          <div data-aos="fade-up-left">
+            <h4 class="text-primary font-semibold mb-2">
+              Tentang Kami
+            </h4>
+            <h2
+              class="text-3xl md:text-4xl font-bold text-secondary mb-6"
+            >
+              Menghadirkan Alam <br />
+              Ke Dalam Ruangan
+            </h2>
+            <p class="text-gray-500 mb-6 leading-relaxed">
+              Kami berdedikasi untuk menyediakan tanaman
+              hias berkualitas tinggi yang tidak hanya
+              memperindah visual, tetapi juga meningkatkan
+              kualitas hidup Anda. Dengan pengalaman
+              bertahun-tahun, kami memilih bibit terbaik.
+            </p>
+            <ul class="space-y-3 mb-8">
+              <li
+                class="flex items-center gap-2 text-gray-600"
+              >
+                <i
+                  class="ri-checkbox-circle-fill text-primary"
+                ></i>
+                Kualitas Premium
+              </li>
+              <li
+                class="flex items-center gap-2 text-gray-600"
+              >
+                <i
+                  class="ri-checkbox-circle-fill text-primary"
+                ></i>
+                Harga Terjangkau
+              </li>
+              <li
+                class="flex items-center gap-2 text-gray-600"
+              >
+                <i
+                  class="ri-checkbox-circle-fill text-primary"
+                ></i>
+                Panduan Perawatan Gratis
+              </li>
+            </ul>
+            <a
+              href="#"
+              class="text-primary font-medium hover:underline flex items-center gap-2"
+              >Pelajari Lebih Lanjut
+              <i class="ri-arrow-right-line"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        data-aos="fade-up"
+        id="popular"
+        class="bg-light/30 py-16"
+      >
+        <div class="container mx-auto px-6">
+          <h2
+            class="text-center text-3xl font-bold text-secondary mb-12"
+          >
+            Tanaman Populer
+          </h2>
+
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6"
+          >
+            <article
+              class="bg-white rounded-xl p-4 shadow-md hover:shadow-xl transition relative group"
+            >
+              <div
+                class="h-48 bg-gray-100 rounded-lg overflow-hidden mb-4 relative"
+              >
+                <img
+                  src="https://image.idntimes.com/post/20240731/1000194249-d970b9a19a754cc9ecd9f9b6f7df74c6-7814363ef49acc5edce94afcfcf5d127.jpg"
+                  alt="Cactus"
+                  class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+                />
+              </div>
+              <h3 class="font-bold text-lg text-gray-800">
+                Kaktus Mini
+              </h3>
+              <div
+                class="flex justify-between items-center mt-2"
+              >
+                <span class="text-primary font-bold text-lg"
+                  >Rp 50.000</span
+                >
+                <button
+                  class="bg-secondary text-white p-2 rounded-full hover:bg-primary transition"
+                >
+                  <i class="ri-shopping-bag-line"></i>
+                </button>
+              </div>
+            </article>
+
+            <article
+              class="bg-white rounded-xl p-4 shadow-md hover:shadow-xl transition relative group"
+            >
+              <div
+                class="h-48 bg-gray-100 rounded-lg overflow-hidden mb-4"
+              >
+                <img
+                  src="https://asset.kompas.com/crops/-fOQWzG4eFS83T6FQREFU8kwBWM=/0x0:1000x667/1200x800/data/photo/2023/07/14/64b137b324d48.jpg"
+                  alt="Monstera"
+                  class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+                />
+              </div>
+              <h3 class="font-bold text-lg text-gray-800">
+                Monstera
+              </h3>
+              <div
+                class="flex justify-between items-center mt-2"
+              >
+                <span class="text-primary font-bold text-lg"
+                  >Rp 120.000</span
+                >
+                <button
+                  class="bg-secondary text-white p-2 rounded-full hover:bg-primary transition"
+                >
+                  <i class="ri-shopping-bag-line"></i>
+                </button>
+              </div>
+            </article>
+
+            <article
+              class="bg-white rounded-xl p-4 shadow-md hover:shadow-xl transition relative group"
+            >
+              <div
+                class="h-48 bg-gray-100 rounded-lg overflow-hidden mb-4"
+              >
+                <img
+                  src="https://www.almanac.com/sites/default/files/styles/or/public/image_nodes/aloe-vera-white-pot_sunwand24-ss_edit_0.jpg?itok=uOJaHAeR"
+                  alt="Aloe Vera"
+                  class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+                />
+              </div>
+              <h3 class="font-bold text-lg text-gray-800">
+                Aloe Vera
+              </h3>
+              <div
+                class="flex justify-between items-center mt-2"
+              >
+                <span class="text-primary font-bold text-lg"
+                  >Rp 45.000</span
+                >
+                <button
+                  class="bg-secondary text-white p-2 rounded-full hover:bg-primary transition"
+                >
+                  <i class="ri-shopping-bag-line"></i>
+                </button>
+              </div>
+            </article>
+
+            <article
+              class="bg-white rounded-xl p-4 shadow-md hover:shadow-xl transition relative group"
+            >
+              <div
+                class="h-48 bg-gray-100 rounded-lg overflow-hidden mb-4"
+              >
+                <img
+                  src="https://rosysoil.com/cdn/shop/articles/Dracaena-trifasciata-plant.jpg?v=1671498817"
+                  alt="Sansevieria"
+                  class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+                />
+              </div>
+              <h3 class="font-bold text-lg text-gray-800">
+                Sansevieria
+              </h3>
+              <div
+                class="flex justify-between items-center mt-2"
+              >
+                <span class="text-primary font-bold text-lg"
+                  >Rp 85.000</span
+                >
+                <button
+                  class="bg-secondary text-white p-2 rounded-full hover:bg-primary transition"
+                >
+                  <i class="ri-shopping-bag-line"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <footer
+        data-aos="fade-up"
+        class="bg-secondary text-white pt-16 pb-8"
+      >
+        <div
+          class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8 mb-12"
+        >
+          <div>
+            <a
+              href="#"
+              class="text-2xl font-bold text-white flex items-center gap-2 mb-4"
+            >
+              <i class="ri-leaf-line"></i> Plantex
+            </a>
+            <p class="text-gray-300 text-sm">
+              Jadikan rumah Anda tempat yang lebih asri
+              dengan koleksi tanaman terbaik kami.
+            </p>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg mb-4">
+              Perusahaan
+            </h3>
+            <ul class="space-y-2 text-gray-300 text-sm">
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-primary transition"
+                  >Komunitas</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-primary transition"
+                  >Karir</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-primary transition"
+                  >Kisah Kami</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg mb-4">Bantuan</h3>
+            <ul class="space-y-2 text-gray-300 text-sm">
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-primary transition"
+                  >Customer Care</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-primary transition"
+                  >Syarat & Ketentuan</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-primary transition"
+                  >Kebijakan Privasi</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg mb-4">Alamat</h3>
+            <p class="text-gray-300 text-sm mb-2">
+              Jl. Hijau Daun No. 123, Jakarta Selatan
+            </p>
+            <p class="text-gray-300 text-sm">
+              support@plantex.com
+            </p>
+            <div class="flex gap-4 mt-4">
+              <a
+                href="#"
+                class="bg-primary/20 p-2 rounded text-xl hover:bg-primary transition"
+                ><i class="ri-facebook-fill"></i
+              ></a>
+              <a
+                href="#"
+                class="bg-primary/20 p-2 rounded text-xl hover:bg-primary transition"
+                ><i class="ri-instagram-line"></i
+              ></a>
+              <a
+                href="#"
+                class="bg-primary/20 p-2 rounded text-xl hover:bg-primary transition"
+                ><i class="ri-twitter-line"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div
+          class="text-center text-gray-400 text-xs border-t border-gray-700 pt-8"
+        >
+          &copy; 2025 Plantex. All rights reserved. Design
+          inspired by Dimas Febrianto.
+        </div>
+      </footer>
+    </main>
+
+    <a
+      data-aos="fade-up"
+      href="#"
+      class="fixed bottom-8 right-8 bg-primary text-white p-3 rounded-lg shadow-lg hover:-translate-y-1 transition z-50 opacity-80 hover:opacity-100"
+      id="scroll-up"
+    >
+      <i class="ri-arrow-up-line text-xl"></i>
+    </a>
+
+    <script>
+      // Mobile Menu Logic
+      const navToggle =
+        document.getElementById("nav-toggle");
+      const navMenu = document.getElementById("nav-menu");
+
+      navToggle.addEventListener("click", () => {
+        navMenu.classList.toggle("hidden");
+      });
+    </script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        once: true,
+        duration: 1200,
+      });
+    </script>
+  </body>
+</html>
